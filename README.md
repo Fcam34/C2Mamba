@@ -80,11 +80,3 @@ These runners provide runnable reference configurations. Exact replication of th
 
 ## Citation
 
-```bibtex
-@inproceedings{fang2027c2mamba,
-  author = {Fang, Shenglei},
-  title = {{C2Mamba}: Cross-Timescale Consistent State-Space Models for Long-Sequence Modeling},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year = {2027}
-}
-```
